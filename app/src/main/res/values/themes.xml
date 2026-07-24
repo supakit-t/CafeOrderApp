@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CafeOrderApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.CafeOrderApp" parent="Base.Theme.CafeOrderApp" />
+
+    <style name="title_style">
+        <item name="android:fontFamily">cursive</item>
+        <item name="android:textSize">48sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="subtitle_style">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:alpha">0.7</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="RoundedImageView">
+        <item name="cornerSize">15dp</item>
+    </style>
+</resources>

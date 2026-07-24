@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange">#D17842</color>
+    <color name="bg_dark">#0C0F14</color>
+    <color name="card_dark">#141921</color>
+    <color name="gray_text">#52555A</color>
+    <color name="light_gray">#c4c4c4</color>
+    <color name="home_bg">#0e090d</color>
+    <color name="topic_txt_color">#FFFFFFFF</color>
+    <color name="card_color">#1E1E1E</color>
+</resources>

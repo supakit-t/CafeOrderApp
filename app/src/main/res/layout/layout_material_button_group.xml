@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.button.MaterialButtonToggleGroup
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tipToggleGroup"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:singleSelection="true">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTip5"
+        style="@style/toggle_button_style"
+        android:text="@string/btn_5_percent"
+        >
+
+    </com.google.android.material.button.MaterialButton>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTip10"
+        style="@style/toggle_button_style"
+        android:text="@string/btn_10_percent"
+        >
+
+    </com.google.android.material.button.MaterialButton>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTip15"
+        style="@style/toggle_button_style"
+        android:text="@string/btn_15_percent">
+
+    </com.google.android.material.button.MaterialButton>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTip20"
+        style="@style/toggle_button_style"
+        android:text="@string/btn_20_percent">
+
+    </com.google.android.material.button.MaterialButton>
+</com.google.android.material.button.MaterialButtonToggleGroup>

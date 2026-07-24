@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">cafe order app</string>
+    <string name="txt_title">Coffee shop</string>
+    <string name="txt_subtitle">Feeling Low? Take a Sip of Coffee</string>
+    <string name="btn_get_started">Get Start</string>
+
+    <string name="txt_home_page">Home</string>
+    <string name="welcome_coffee">It\'s a Great Day for Coffee</string>
+    <string name="hint_search_coffee">Find your coffee...</string>
+    <string name="cat_hot_coffee">Hot Coffee</string>
+    <string name="cat_cold_coffee">Cold Coffee</string>
+    <string name="cat_cappuccino">Cappuccino</string>
+
+    <string name="tip_calculate">TIP Calculate</string>
+    <string name="bill_topic">Bill Amount (THB)</string>
+    <string name="tip_percentage">Tip Percentage</string>
+
+    <string name="btn_5_percent">5%</string>
+    <string name="btn_10_percent">10%</string>
+    <string name="btn_15_percent">15%</string>
+    <string name="btn_20_percent">20%</string>
+
+    <string name="calculate_tip">Calculate Tip</string>
+
+    <string name="result_txt">Result ------------------------------</string>
+    <string name="bill_amount">Bill Amount  : </string>
+    <string name="tip_amount">Tip  :</string>
+    <string name="total_pay">Total Pay  :</string>
+    <string name="dot_line">------------------------------</string>
+    <string name="total_price">950</string>
+    <string name="bill_price">850</string>
+    <string name="th_currency">THB</string>
+
+
+</resources>
